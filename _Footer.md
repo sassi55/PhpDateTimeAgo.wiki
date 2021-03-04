@@ -1,0 +1,1 @@
+[you can see our blogs](https://www.ebastores.com/blogs)
